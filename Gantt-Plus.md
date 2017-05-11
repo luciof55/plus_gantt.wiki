@@ -9,5 +9,5 @@ You can create a custom field, named "asignacion" at issue level, user level or 
 **Attention** This plugin extends core function
 
 1. Download zip and go to Redmine plugins folder and unzip the plugin
-1. Or go to Redmine plugins folder and run "git clone https://github.com/luciof55/gantt_plus.git"
+1. Or go to Redmine plugins folder and run "git clone https://github.com/luciof55/plus_gantt.git"
 1. Then enable the plugin “Administration->Plugins” for projects
