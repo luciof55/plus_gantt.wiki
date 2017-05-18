@@ -13,6 +13,10 @@ The control date will be set to current date, you can change the value to anothe
 
 **Issues whit no estimated time, but with start date or due date will be rendered, but the expected progress will be 0%**
 
+![](https://github.com/luciof55/plus_gantt/blob/master/image-tree-4.PNG)
+
+![](https://github.com/luciof55/plus_gantt/blob/master/image-tree-3.PNG)
+
 ## Issue due date calculation.
 
 When a issue is created or updated, the plugin calcualte and update the issue due date, based on start date, estimated time and hours per day configuration. Hollidays are included in the calculation, if they are presents. Also bulk updates and create relantionship triggers due date calculation.
